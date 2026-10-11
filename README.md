@@ -18,7 +18,7 @@ The **FxTT MT5 Session High/Low** indicator marks the high and low price reached
 
 Session highs and lows are among the most reliable areas of support and resistance in the forex market. Institutional order flow concentrates around these levels, making them essential reference points for breakout, pullback, and range-trading strategies.
 
-**Product page & documentation:** [forextradingtools.eu/products/indicators/session-high-low-mt5-free](https://forextradingtools.eu/products/indicators/session-high-low-mt5-free/)
+**Product page & documentation:** [forextradingtools.eu/en/marketplace/session-high-low-mt5](https://forextradingtools.eu/en/marketplace/session-high-low-mt5)
 
 ---
 
@@ -286,11 +286,11 @@ See [LICENSE](./LICENSE) for details.
 All free indicators and EAs from Forex Trading Tools:
 
 - 🔗 [FxTT MT5 Pivot Points – Free MT5 Indicator](https://github.com/ForexTradingTools/fxtt-mt5-pivot-points)
-- 🔗 [FxTT MT5 Forex Scanner – Free MT5 Indicator](https://forextradingtools.eu/products/indicators/mt5-forex-scanner-free/)
-- 🔗 [FxTT Multi-purpose Forex Scanner – Free MT4 Indicator](https://forextradingtools.eu/products/indicators/forex-scanner-free/)
-- 🔗 [Strategy Checklist – Free MT4 Indicator](https://forextradingtools.eu/products/indicators/strategy-checklist-free-indicator/)
-- 🔗 [MTF Triple Moving Averages – Free MT4 Indicator](https://forextradingtools.eu/products/indicators/mtf-triple-moving-averages-free-indicator/)
-- 🔗 [MTF Bollinger Bands – Free MT5 Indicator](https://forextradingtools.eu/products/indicators/mtf-bollinger-bands-mt5-indicator/)
+- 🔗 [FxTT MT5 Forex Scanner – Free MT5 Indicator](https://forextradingtools.eu/en/marketplace/mt5-forex-scanner)
+- 🔗 [FxTT Multi-purpose Forex Scanner – Free MT4 Indicator](https://forextradingtools.eu/en/marketplace/forex-scanner)
+- 🔗 [Strategy Checklist – Free MT4 Indicator](https://forextradingtools.eu/en/marketplace/strategy-checklist)
+- 🔗 [MTF Triple Moving Averages – Free MT4 Indicator](https://forextradingtools.eu/en/marketplace/mtf-triple-ma)
+- 🔗 [MTF Bollinger Bands – Free MT5 Indicator](https://forextradingtools.eu/en/marketplace/mtf-bollinger-bands-mt5)
 
 ---
 
