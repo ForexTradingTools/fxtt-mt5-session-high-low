@@ -2,13 +2,17 @@
 
 ![MQL5](https://img.shields.io/badge/MQL5-Indicator-blue?style=flat-square)
 ![MT5](https://img.shields.io/badge/Platform-MetaTrader%205-informational?style=flat-square)
-![Version](https://img.shields.io/badge/Version-2.20-orange?style=flat-square)
+![Version](https://img.shields.io/badge/Version-2.30-orange?style=flat-square)
 ![License](https://img.shields.io/badge/License-MIT-green?style=flat-square)
 ![Free](https://img.shields.io/badge/Price-Free-brightgreen?style=flat-square)
 
 > A free, open-source MT5 indicator that draws the high and low of the Asia, Europe, and New York trading sessions — with background shading, price labels, daily H/L lines, and one-click toggle buttons — directly on your chart.
 
 ![FxTT MT5 Session High/Low](screenshots/session-high-low-chart.png)
+
+> **Released version: 2.30** (four toggle buttons). This is the build the [product page](https://forextradingtools.eu/en/marketplace/session-high-low-mt5) download and the [YouTube tutorial](https://youtu.be/7OZnrnfSmqA) use. Its source is [`releases/fxtt-session-high-low-v2_30.mq5`](releases/fxtt-session-high-low-v2_30.mq5).
+>
+> **`src/` holds 3.10, which is unreleased.** It replaces the buttons with a checkbox panel and stays unreleased until the product page and video are updated for it. `releases/fxtt-session-high-low-v3_1.ex5` is a preview build of that panel UI.
 
 ---
 
@@ -53,15 +57,15 @@ Session highs and lows are among the most reliable areas of support and resistan
 
 - **Platform:** MetaTrader 5 (MT5)
 - **File type:** `.ex5` (compiled) / `.mq5` (source)
-- **Version:** 2.20 (March 2026)
+- **Version:** 2.30 (released)
 - **Instruments:** Forex, gold, indices, crypto, and all MT5-supported symbols
 
 ---
 
 ## 🚀 Installation
 
-1. Download `fxtt-session-high-low.ex5` from the [Releases](https://github.com/ForexTradingTools/fxtt-mt5-session-high-low/releases) page
-   *(or compile `fxtt-session-high-low.mq5` yourself in the MetaEditor)*
+1. Download `fxtt-session-high-low.zip` from the [v2.30 release](https://github.com/ForexTradingTools/fxtt-mt5-session-high-low/releases/tag/v2.30) and extract `fxtt-session-high-low.ex5`
+   *(or compile `releases/fxtt-session-high-low-v2_30.mq5` yourself in MetaEditor)*
 2. Open MT5 → **File → Open Data Folder**
 3. Navigate to `MQL5/Indicators/`
 4. Copy `fxtt-session-high-low.ex5` into that folder
@@ -179,7 +183,7 @@ The indicator includes a compact on-chart button panel for quick control without
 
 - **Platform:** MetaTrader 5 (MT5)
 - **File type:** `.ex5` compiled file / `.mq5` source file
-- **Version:** 2.20
+- **Version:** 2.30
 - **Instruments:** Forex, gold, indices, crypto, and other MT5-supported symbols
 - **Install folder:** `MQL5/Indicators/`
 
@@ -189,10 +193,14 @@ The indicator includes a compact on-chart button panel for quick control without
 
 ```
 fxtt-mt5-session-high-low/
-├── src/
-│   └── fxtt-session-high-low.mq5        # Full MQL5 source code
+├── src/                                  # 3.10 (unreleased checkbox-panel UI)
+│   ├── fxtt-session-high-low.mq5
+│   └── CSessionHighLow.mqh
 ├── releases/
-│   └── fxtt-session-high-low.ex5        # Compiled MT5 binary (ready to install)
+│   ├── fxtt-session-high-low-v2_30.ex5   # Released 2.30 build (ready to install)
+│   ├── fxtt-session-high-low-v2_30.mq5   # Source of the released 2.30 build
+│   ├── fxtt-session-high-low-v3_1.ex5    # Unreleased 3.10 preview build
+│   └── fxtt-session-high-low.ex5         # Previous 2.20 build
 ├── screenshots/
 │   ├── session-high-low-chart.png        # Indicator on MT5 chart
 │   └── session-high-low-settings.png     # Settings panel
@@ -202,6 +210,13 @@ fxtt-mt5-session-high-low/
 ---
 
 ## 📝 Changelog
+
+### v3.10 — unreleased (`src/`)
+- Replaces the four toggle buttons with a collapsible checkbox panel
+- Not shipped until the product page and tutorial cover the new panel
+
+### v2.30 — released
+- Added Timeframe Background: higher-timeframe candles (D1 by default) drawn as pale blocks behind the chart
 
 ### v2.20 — March 2026
 - Added toggle button panel for one-click show/hide of lines, labels, background, and daily H/L
